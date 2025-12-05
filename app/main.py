@@ -5,7 +5,19 @@ from . import models
 from . database import engine
 from .config import settings
 from fastapi.middleware.cors import CORSMiddleware
+import os
 
+from sqlalchemy import create_engine
+
+
+
+
+SQLALCHEMY_DATABASE_URL = os.getenv("SQLALCHEMY_DATABASE_URL")
+
+engine = create_engine(
+   SQLALCHEMY_DATABASE_URL,
+    connect_args ={"sslmode": "require"}
+)
 
 
 
@@ -14,6 +26,9 @@ from fastapi.middleware.cors import CORSMiddleware
 
 
 app = FastAPI()
+
+
+
 
 origins = ["https://www.google.com"]
 
