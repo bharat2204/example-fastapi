@@ -28,7 +28,7 @@ MarkupSafe==3.0.3
 mdurl==0.1.2
 orjson==3.11.4
 passlib==1.7.4
-psycopg2==2.9.11
+psycopg[binary]>=3.1
 pyasn1==0.6.1
 pycparser==2.23
 pydantic==2.12.4
@@ -48,7 +48,7 @@ sentry-sdk==2.44.0
 shellingham==1.5.4
 six==1.17.0
 sniffio==1.3.1
-SQLAlchemy==1.4.54
+SQLAlchemy>=2.0
 starlette==0.49.3
 typer==0.20.0
 typing-inspection==0.4.2
@@ -58,3 +58,4 @@ urllib3==2.5.0
 uvicorn==0.38.0
 watchfiles==1.1.1
 websockets==15.0.1
+
