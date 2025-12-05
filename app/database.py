@@ -1,13 +1,13 @@
 from sqlalchemy import create_engine
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
-import psycopg
-
-
-from psycopg.rows import dict_row
 import time
+
+
+
+
 from . config import settings
-import os
+
 
 SQLALCHEMY_DATABASE_URL = settings.SQLALCHEMY_DATABASE_URL
 
@@ -26,16 +26,16 @@ def get_db():
     finally:
         db.close()
         
-while True:
+#while True:
    
-    try:
-        connection = psycopg.connect(host = 'localhost',database ='fastapi',user= 'postgres',password = '@RashiM2112',cursor_factory=dict_row)   
+   # try:
+        #connection = psycopg2.connect(host = 'localhost',database ='fastapi',user= 'postgres',password = '@RashiM2112',cursor_factory=dict_row)   
 
             
-        cursor = connection.cursor()
-        print ("Database connection was successful")
-        break
-    except Exception as error:
-        print("Connecting to database failed")
-        print("Error:",error)
-        time.sleep(2)
+        #cursor = connection.cursor()
+       # print ("Database connection was successful")
+       # break
+    #except Exception as error:
+        #print("Connecting to database failed")
+        #print("Error:",error)
+        #time.sleep(2)
